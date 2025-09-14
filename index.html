@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>product management system</title>
+    <link type="image/png" rel="icon" href="product-management.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <div class="container">
+      <div class="head">
+        <h2>CRUDS Operations pure js</h2>
+        <p>product management system</p>
+      </div>
+
+      <div class="input">
+        <input type="text" id="title" placeholder="product title">
+        <div class="priceBox">
+        <input onkeyup="getTotal()" type="number" id="price" placeholder="product price">
+        <input onkeyup="getTotal()" type="number" id="taxes" placeholder="product taxes">
+        <input onkeyup="getTotal()" type="number" id="ads" placeholder="product ads">
+        <input onkeyup="getTotal()" type="number" id="discount" placeholder="product discount">
+        <div id="total"></div>
+        </div>
+        <input type="number" id="count" placeholder="product count">
+        <input type="text" id="category" placeholder="product category">
+        <button id="submit">create</button>
+      </div>
+
+      <div class="outbut">
+        <div class="searchBox">
+            <input type="search" onkeyup="searchData(this.value)" id="search" placeholder="search">
+            <div class="searchBtn">
+                <button onclick="getSearchMood(this.id)" id="searchTitle" class="active">search by title</button>
+                <button onclick="getSearchMood(this.id)" id="searchCategory">search by category</button>
+            </div>
+            <div id="deleteAll"></div>
+                <table>
+                    <tr>
+                        <th>id</th>
+                        <th>Title</th>
+                        <th>Price</th>
+                        <th>Taxes</th>
+                        <th>Ads</th>
+                        <th>Discount</th>
+                        <th>Total</th>
+                        <th>Category</th>
+                        <th>Update</th>
+                        <th>Delete</th>
+                    </tr>
+                    <tbody id="tableBody">
+                        <!-- Dynamic content will be inserted here -->
+                    </tbody>
+                </table>
+       
+      </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
